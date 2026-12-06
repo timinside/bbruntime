@@ -62,13 +62,27 @@ Use <b>bbruntimeSetupOffline.exe</b> if you want the offline package. Use <b>bbr
 Starting from <b>1.3</b>, the installer is downgraded for Windows XP support (beta). The installed runtime/app compatibility depends on the specific runtime components and your system.
 </details>
 
-## Author & Socials
+## 🌐 Author & Socials
 
-Want to follow development and other projects by **bbzer0**? Join the Telegram channel.
+Want to follow the development, see what **bbzer0** is working on, and get news about FlaxyIDE and other projects? Join the Telegram channel. Everyone is welcome!
 
-- Telegram: [@bbzer0_community](https://t.me/bbzer0_community)
+<table>
+  <tr>
+    <td align="center" width="64">
+      <a href="https://t.me/bbzer0_community">
+        <img src="https://github.com/user-attachments/assets/6a992317-a16b-4f6e-a596-81aad27f5d2d" width="32" height="32" alt="Telegram" />
+      </a>
+    </td>
+    <td>
+      <b><a href="https://t.me/bbzer0_community"><i>my name is bbzer0</i> on Telegram</a></b><br />
+      Information about my projects, updates, and announcements.<br />
+      <sub>🇷🇺 The channel is in Russian. Please join us!</sub>
+    </td>
+  </tr>
+</table>
 
-## License
+---
 
-This repository is distributed under the terms of the license in this repository (if present).  
-Copyright © 2024-2026 bbzer0
+<div align="center">
+  Made with ❤️ by <a href="https://github.com/timinside">bbzer0</a>
+</div>
