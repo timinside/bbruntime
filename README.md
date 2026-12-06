@@ -29,6 +29,7 @@ Always grab the latest release for the most stable experience.
 | File | What it is |
 |---|---|
 | **bbruntimeSetup.exe** | Online installer |
+| **bbruntimeSetupOffline.exe** | Offline installer (includes bundled runtime files) — **recommended for Windows XP** |
 | **bbruntimeSetupOffline.exe** | Offline installer (includes bundled runtime files) |
 | **jre.zip** | Runtime archive used by the installer/runtime setup |
 
