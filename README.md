@@ -2,8 +2,7 @@
 
   # bbruntime
 
-  ### Runtime library for bbzer0 projects.
-  **A runtime package used by FlaxyIDE and other apps to run correctly**
+  #### A runtime package used by FlaxyIDE and other apps to run correctly
 
 </div>
 
